@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pymongo
+dnspython
+pydantic
+requests
+beautifulsoup4
